@@ -1,4 +1,4 @@
-# ![Icon](https://github.com/nebhead/PiFire/tree/main/static/img/launcher-icon-1x.png) PiFire
+# ![Icon](https://github.com/nebhead/PiFire/static/img/launcher-icon-1x.png) PiFire
 ## Raspberry Pi Zero W based Smoker Grill Controller using Python 3 and Flask/Gunicorn/nginx
 *Also uses Bootstrap 4 (http://getbootstrap.com/) w/jQuery and Popper support*
 
