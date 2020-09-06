@@ -1,4 +1,4 @@
-# ![Icon](https://github.com/nebhead/PiFire/static/img/launcher-icon-1x.png) PiFire
+# ![Icon](https://github.com/nebhead/PiFire/blob/main/static/img/launcher-icon-1x.png) PiFire
 ## Raspberry Pi Zero W based Smoker Grill Controller using Python 3 and Flask/Gunicorn/nginx
 *Also uses Bootstrap 4 (http://getbootstrap.com/) w/jQuery and Popper support*
 
@@ -27,17 +27,17 @@ What I did keep from dborello's project was the PID controller which was the hea
 
 The dashboard is where most of your key information and controls are at.  This is the screen that greets you when you access the PiFire WebUI on your PC, Mac or Tablet in a browser.
 
-![Dashboard](docs/webui/PiFire-Dashboard-00.png)
+![Dashboard](https://github.com/nebhead/PiFire/blob/main/docs/webui/PiFire-Dashboard-00.png)
 
 For those of us who like to see the data, PiFire allows you to graph and save your cook history.  It's also a great way to monitor your cook in realtime.  
 
-![History](docs/webui/PiFire-History-00.png)
+![History](https://github.com/nebhead/PiFire/blob/main/docs/webui/PiFire-History-00.png)
 
 This is what PiFire looks like on your mobile device.
 
-![Mobile Dashboard](docs/webui/PiFire-Mobile-00.jpg)
+![Mobile Dashboard](https://github.com/nebhead/PiFire/blob/main/docs/webui/PiFire-Mobile-00.jpg)
 
-![Mobile History](docs/webui/PiFire-Mobile-01.jpg)
+![Mobile History](https://github.com/nebhead/PiFire/blob/main/docs/webui/PiFire-Mobile-01.jpg)
 
 Here's a brief YouTube video giving a basic overview of the PiFire web interfaces.
 
@@ -47,9 +47,9 @@ Here's a brief YouTube video giving a basic overview of the PiFire web interface
 
 A shot of the splash screen on the display when booting up.  
 
-![Splash](docs/photos/HW-Splash.jpg)
+![Splash](https://github.com/nebhead/PiFire/blob/main/docs/photos/HW-Splash.jpg)
 
 Typical temperature display for the grill.
 
-![Display Temp](docs/photos/HW-Display-Temp.jpg)
+![Display Temp](https://github.com/nebhead/PiFire/blob/main/docs/photos/HW-Display-Temp.jpg)
 
